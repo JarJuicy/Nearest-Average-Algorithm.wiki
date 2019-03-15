@@ -1,1 +1,2 @@
-There will be more stuffs here in the future
+# Documentation for Best Average Algorithm
+Before you start, remember to copy the src.py file to your code directory. <br>

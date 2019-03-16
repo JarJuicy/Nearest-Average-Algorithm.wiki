@@ -12,3 +12,7 @@ alg.train({(1, 1, 1):(4, 6, 9), (5, 6, 7):(3, 4, 5), (6, 6, 5):(2, 4, 5), (6, 5,
 As described in README, the dataset should be a dictionary of the coordinates in tuple and their corresponding values in tuple. 
 <br>
 Then we can predict some values using the predict() function.
+``` python
+print(alg.predict([(6, 6, 6)], 3, 1.1))
+# (2.0, 4.666666666666667, 5.0)
+```
